@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1012536864980",
+    "project_id": "nammanala-39b8c",
+    "storage_bucket": "nammanala-39b8c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1012536864980:android:cee5b983a90b60bb3b8b41",
+        "android_client_info": {
+          "package_name": "com.nammanala"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEF-fZhTEYo6rHHCa6uGrDqe2j4OtvTnM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
